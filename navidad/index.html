@@ -113,7 +113,7 @@ function checkContact(){if(!validate())return false;if(state.name.trim().length<
 let tm;function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');clearTimeout(tm);tm=setTimeout(()=>$('toast').classList.remove('show'),2600)}
 function init(){document.querySelectorAll('[data-img]').forEach(e=>e.src=pic(e.dataset.img));$('heroPhoto').src=pic('fireplace');$('ambientBg').style.setProperty('--ambient-img',`url("${pic('fireplace')}")`);document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>setCategory(b.dataset.cat));$('nextStep').onclick=next;$('prevStep').onclick=()=>{if(step>1){step--;renderWizard()}};restoreDraft();setCategory(active().cat);renderWizard()}
 const PUBLIC_WHATSAPP = '18495245620';
-const RESERVA_API = 'https://us-central1-erikccarela.cloudfunctions.net/crmNavidadReserva';
+const RESERVA_API = 'https://dcarela-api.dcarela-compufoto.workers.dev/functions/crmNavidadReserva';
 const RESERVA_ORIGINS = new Set(['https://dcarelacompufoto.com', 'https://www.dcarelacompufoto.com']);
 
 function escenasIncluidas(combo) {
@@ -277,7 +277,9 @@ async function submitRequest() {
     if ($('sendStatus')) $('sendStatus').textContent = 'Solicitud guardada · ' + data.folio + '. Si WhatsApp no abre, pulsa Enviar solicitud otra vez.';
     window.location.assign(whatsappURL(data.folio, payload));
   } catch {
-    if ($('sendStatus')) $('sendStatus').textContent = 'No pudimos confirmar el envío. Tus datos siguen aquí. Pulsa Enviar solicitud para reintentar.';
+    // Sin acuse del servidor la solicitud no se pierde: sigue por WhatsApp con todos los datos, sin folio.
+    if ($('sendStatus')) $('sendStatus').textContent = 'Te llevamos a WhatsApp con tu solicitud. Si no abre, pulsa Enviar solicitud otra vez.';
+    window.location.assign(whatsappURL(null, payload));
   } finally {
     sendingRequest = false;
     if ($('sendRequest')) {
