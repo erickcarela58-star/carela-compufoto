@@ -91,7 +91,6 @@ function seccionCombos(cat, combos) {
   <p class="bajada">Cada combo muestra cuántas fotos digitales, impresiones, cuadros y detalles incluye. Precios en pesos dominicanos.</p>
   ${comun}
   ${t.html}
-  <p class="nota-tabla">El precio mostrado es «desde»: te confirmamos el total por WhatsApp según lo que elijas.</p>
 </div></section>`,
   };
 }

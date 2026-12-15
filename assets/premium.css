@@ -169,7 +169,6 @@ ul, ol, dl, dd { margin: 0; padding: 0; }
 .sin { color: var(--tenue); }
 .incluye-fila { margin: 8px 0 0; font-size: 14px; color: var(--tenue); }
 .c-precio { min-width: 232px; }
-.c-precio .desde { display: block; font-size: 14px; color: var(--tenue); }
 .c-precio .boton { display: flex; width: 100%; margin-top: 12px; }
 .precio { display: block; font: 700 21px/1.2 var(--f-titulo); color: var(--azul); }
 .c-reservar { min-width: 190px; }
@@ -307,3 +306,5 @@ ul, ol, dl, dd { margin: 0; padding: 0; }
 @media (min-width: 800px) { .pie-cols { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; } }
 
 @media print { .cabecera, .menu-movil, .pie, .cierre, .acciones, .c-reservar { display: none; } }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }

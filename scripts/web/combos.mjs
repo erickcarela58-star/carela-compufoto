@@ -55,7 +55,7 @@ function celdaLista(lista) {
 }
 
 function mensajeCombo(cat, c) {
-  return `Hola D' Carela, quiero reservar el combo ${c.name} de ${cat.etiqueta} (desde ${rd(precioNumero(c.price))}).`;
+  return `Hola D' Carela, quiero reservar el combo ${c.name} de ${cat.etiqueta} (${rd(precioNumero(c.price))}).`;
 }
 
 function fila(cat, c, incluyeComun) {
@@ -73,7 +73,7 @@ function fila(cat, c, incluyeComun) {
   <td class="c-impresas" data-etiqueta="Impresas">${celdaLista(partes.impresas)}</td>
   <td class="c-cuadros" data-etiqueta="Cuadros y álbumes">${celdaLista(partes.cuadros)}</td>
   <td class="c-detalles" data-etiqueta="Detalles">${celdaLista(partes.detalles)}${incluyeFila}</td>
-  <td class="c-precio"><div class="precio-bloque"><span class="desde">desde</span><b class="precio">${rd(precio)}</b></div><a class="boton boton-wa boton-chico" href="${enlaceWa(WA.central, mensajeCombo(cat, c))}" target="_blank" rel="noopener">Reservar por WhatsApp<span class="solo-lector"> · ${esc(c.name)}</span></a></td>
+  <td class="c-precio"><div class="precio-bloque"><b class="precio">${rd(precio)}</b></div><a class="boton boton-wa boton-chico" href="${enlaceWa(WA.central, mensajeCombo(cat, c))}" target="_blank" rel="noopener">Reservar por WhatsApp<span class="solo-lector"> · ${esc(c.name)}</span></a></td>
 </tr>`;
 }
 
