@@ -4,12 +4,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { CATEGORIAS } from './web/categorias.mjs';
 import { RAIZ, escribir, leerJson } from './web/lib.mjs';
+import { paginaAlbum } from './web/pagina-album.mjs';
 import { paginaCategoria } from './web/pagina-categoria.mjs';
 import { paginaContacto, paginaInicio } from './web/pagina-inicio.mjs';
 
 export function generarPaginas() {
   const combos = leerJson('combos-data.json');
-  const paginas = { 'index.html': paginaInicio(combos), 'inicio.html': paginaInicio(combos, { alterna: true }), 'contacto.html': paginaContacto() };
+  const paginas = { 'index.html': paginaInicio(combos), 'inicio.html': paginaInicio(combos, { alterna: true }), 'contacto.html': paginaContacto(), 'album.html': paginaAlbum() };
   for (const cat of CATEGORIAS) paginas[cat.archivo] = paginaCategoria(cat, combos);
   return paginas;
 }

@@ -7,7 +7,7 @@ const FUENTES =
 
 export const MENSAJE_GENERAL = "Hola D' Carela, quiero reservar una sesión 📸";
 
-export function head({ titulo, descripcion, canonical, imagenOg, jsonld = [], raiz = '', robots = '' }) {
+export function head({ titulo, descripcion, canonical, imagenOg, jsonld = [], raiz = '', robots = '', pixel = true }) {
   const ld = jsonld.map((j) => `<script type="application/ld+json">${j}</script>`).join('\n');
   const url = canonical.startsWith('http') ? canonical : SITIO + canonical;
   const og = imagenOg.startsWith('http') ? imagenOg : SITIO + '/' + imagenOg.replace(/^\//, '');
@@ -34,8 +34,7 @@ export function head({ titulo, descripcion, canonical, imagenOg, jsonld = [], ra
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${FUENTES}" rel="stylesheet">
 <link rel="stylesheet" href="${raiz}assets/premium.css?v=${VERSION_ACTIVOS}">
-<script defer src="${raiz}assets/pixel-dcarela.js?v=1"></script>
-</head>`;
+${pixel ? `<script defer src="${raiz}assets/pixel-dcarela.js?v=1"></script>\n` : ''}</head>`;
 }
 
 function navegacion(activo, raiz, inicioHref) {
