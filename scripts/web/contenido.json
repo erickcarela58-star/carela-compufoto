@@ -1,0 +1,406 @@
+{
+ "paginas": {
+  "xv": {
+   "faq": [
+    [
+     "¿Qué incluye el vestuario de XV?",
+     "Vestido, corona, cretona, tutú y maquillaje, además de la ambientación. Puedes elegir el color del vestido."
+    ],
+    [
+     "¿Puedo elegir el color y estilo del vestido?",
+     "Sí. Tenemos varios vestidos de gala; escoges el color y el estilo que más te guste dentro de tu combo."
+    ],
+    [
+     "¿El maquillaje profesional está incluido?",
+     "Sí, el maquillaje va incluido en la sesión de XV. Si deseas un estilo específico, lo coordinamos antes por WhatsApp."
+    ],
+    [
+     "¿Cuántos cambios de vestuario puedo hacer?",
+     "Depende del combo que elijas. Cuéntanos cuántos looks quieres y te recomendamos el combo ideal."
+    ],
+    [
+     "¿Cómo reservo mi sesión?",
+     "Nos escribes por WhatsApp, elegimos juntos el combo y la fecha, y con un abono dejamos tu cita apartada. Así aseguras tu cupo."
+    ],
+    [
+     "¿Los precios incluyen impresiones y digitales?",
+     "Sí. Cada combo indica exactamente cuántas fotos impresas, digitales, cuadros y detalles incluye. Sin cargos ocultos ni letra chica."
+    ],
+    [
+     "¿Puedo apartar mi fecha con un abono?",
+     "Sí. Con un abono dejamos tu cita reservada y el resto lo completas el día de la sesión. Coordinamos todo por WhatsApp."
+    ],
+    [
+     "¿Dónde están ubicados?",
+     "Tenemos dos sucursales en La Romana: Los Mulos / Villa Hermosa (principal) y Plaza Artesanal. Mira el mapa en la sección “Dónde estamos”."
+    ],
+    [
+     "¿Hacen sesiones fuera del estudio?",
+     "Sí. Vamos a tu locación dentro de La Romana y alrededores. Escríbenos la zona y coordinamos disponibilidad y logística."
+    ],
+    [
+     "¿Cuándo recibo mis fotos editadas?",
+     "Editamos cada foto con cuidado (piel, color y luz). Al reservar te damos el tiempo estimado de entrega y te avisamos por WhatsApp cuando estén listas."
+    ],
+    [
+     "¿Puedo cambiar la fecha si me surge algo?",
+     "Sí. Avisándonos con anticipación por WhatsApp reprogramamos tu cita sin problema, según disponibilidad de agenda."
+    ]
+   ],
+   "title": "Tus XV: el día que te sientes una reina · D' Carela Compufoto",
+   "desc": "Solo cumples 15 una vez. Vestido de gala, corona, cretona, tutú y maquillaje incluidos, con dirección pose por pose para que brilles como siempre lo soñaste.",
+   "ogimg": "https://dcarelacompufoto.com/img/pf_xv_4.webp",
+   "h1": "Tus XV: el día que te sientes una reina",
+   "lead": "Solo cumples 15 una vez. Vestido de gala, corona, cretona, tutú y maquillaje incluidos, con dirección pose por pose para que brilles como siempre lo soñaste.",
+   "waHero": "Hola, quiero reservar una sesión de XV años",
+   "incl_title": "Vestido, corona y todo el glamour",
+   "incl_lead": "Vestido de gala, Corona y cretona, Tutú, Maquillaje profesional, Número globo 15, Ambientación — todo incluido en tu sesión, sin costo extra.",
+   "final_h": "¿Lista para tu sesión de XV años?",
+   "final_wa": "Hola D' Carela, quiero reservar mi sesión de XV años 📸",
+   "videos": [
+    "video/vid_xv_1.mp4#t=0.1",
+    "video/vid_xv_2.mp4#t=0.1",
+    "video/vid_xv_3.mp4#t=0.1"
+   ],
+   "ldjson": []
+  },
+  "cumpleanos": {
+   "faq": [
+    [
+     "¿Para qué edades hacen cumpleaños?",
+     "Para cualquier edad: desde el primer añito hasta adultos y sesiones en familia. Adaptamos la ambientación a quien festeja."
+    ],
+    [
+     "¿La ambientación y el bizcocho están incluidos?",
+     "Sí. Montamos la escena con bizcocho artificial, flores y globos según el combo. Tú solo llegas a disfrutar."
+    ],
+    [
+     "¿Puedo llevar mi propia decoración o temática?",
+     "¡Claro! Trae tus detalles o envíanos una referencia y la integramos a tu sesión."
+    ],
+    [
+     "¿Cómo reservo mi sesión?",
+     "Nos escribes por WhatsApp, elegimos juntos el combo y la fecha, y con un abono dejamos tu cita apartada. Así aseguras tu cupo."
+    ],
+    [
+     "¿Los precios incluyen impresiones y digitales?",
+     "Sí. Cada combo indica exactamente cuántas fotos impresas, digitales, cuadros y detalles incluye. Sin cargos ocultos ni letra chica."
+    ],
+    [
+     "¿Puedo apartar mi fecha con un abono?",
+     "Sí. Con un abono dejamos tu cita reservada y el resto lo completas el día de la sesión. Coordinamos todo por WhatsApp."
+    ],
+    [
+     "¿Dónde están ubicados?",
+     "Tenemos dos sucursales en La Romana: Los Mulos / Villa Hermosa (principal) y Plaza Artesanal. Mira el mapa en la sección “Dónde estamos”."
+    ],
+    [
+     "¿Hacen sesiones fuera del estudio?",
+     "Sí. Vamos a tu locación dentro de La Romana y alrededores. Escríbenos la zona y coordinamos disponibilidad y logística."
+    ],
+    [
+     "¿Cuándo recibo mis fotos editadas?",
+     "Editamos cada foto con cuidado (piel, color y luz). Al reservar te damos el tiempo estimado de entrega y te avisamos por WhatsApp cuando estén listas."
+    ],
+    [
+     "¿Puedo cambiar la fecha si me surge algo?",
+     "Sí. Avisándonos con anticipación por WhatsApp reprogramamos tu cita sin problema, según disponibilidad de agenda."
+    ]
+   ],
+   "title": "Celebra tu día con fotos que enamoran · D' Carela Compufoto",
+   "desc": "Tu cumpleaños merece más que una foto de celular. Ambientación, bizcocho artificial y detalles personalizados para cualquier edad — te lo montamos todo y tú solo brillas.",
+   "ogimg": "https://dcarelacompufoto.com/img/pf_cumple_9.webp",
+   "h1": "Celebra tu día con fotos que enamoran",
+   "lead": "Tu cumpleaños merece más que una foto de celular. Ambientación, bizcocho artificial y detalles personalizados para cualquier edad — te lo montamos todo y tú solo brillas.",
+   "waHero": "Hola, quiero reservar una sesión de cumpleaños",
+   "incl_title": "Ambientación y detalles para tu festejo",
+   "incl_lead": "Círculo de sombras, Montaje de periódico personalizado, Flores, Globos, Bizcochos artificiales, Montajes digitales, Silla de maquillaje, Cubos de madera blancos, Fondos a elegir — todo incluido en tu sesión, sin costo extra.",
+   "final_h": "¿Lista para tu sesión de cumpleaños?",
+   "final_wa": "Hola D' Carela, quiero reservar mi sesión de cumpleaños 📸",
+   "videos": [
+    "video/vid_cumple_1.mp4#t=0.1",
+    "video/vid_cumple_2.mp4#t=0.1",
+    "video/vid_cumple_3.mp4#t=0.1"
+   ],
+   "ldjson": []
+  },
+  "infantil": {
+   "faq": [
+    [
+     "¿Y si mi bebé llora o no coopera?",
+     "Tenemos paciencia y experiencia con peques. Jugamos, esperamos el momento y logramos sonrisas naturales sin apuros."
+    ],
+    [
+     "¿Puedo elegir la temática o el fondo digital?",
+     "Sí. Elige un fondo digital de nuestro catálogo, envíanos una referencia de Pinterest o pide una temática a medida."
+    ],
+    [
+     "¿Hacen smash cake / primer añito?",
+     "Sí, es de nuestras sesiones favoritas. Incluye ambientación temática y todo el color para ese primer gran día."
+    ],
+    [
+     "¿Cómo reservo mi sesión?",
+     "Nos escribes por WhatsApp, elegimos juntos el combo y la fecha, y con un abono dejamos tu cita apartada. Así aseguras tu cupo."
+    ],
+    [
+     "¿Los precios incluyen impresiones y digitales?",
+     "Sí. Cada combo indica exactamente cuántas fotos impresas, digitales, cuadros y detalles incluye. Sin cargos ocultos ni letra chica."
+    ],
+    [
+     "¿Puedo apartar mi fecha con un abono?",
+     "Sí. Con un abono dejamos tu cita reservada y el resto lo completas el día de la sesión. Coordinamos todo por WhatsApp."
+    ],
+    [
+     "¿Dónde están ubicados?",
+     "Tenemos dos sucursales en La Romana: Los Mulos / Villa Hermosa (principal) y Plaza Artesanal. Mira el mapa en la sección “Dónde estamos”."
+    ],
+    [
+     "¿Hacen sesiones fuera del estudio?",
+     "Sí. Vamos a tu locación dentro de La Romana y alrededores. Escríbenos la zona y coordinamos disponibilidad y logística."
+    ],
+    [
+     "¿Cuándo recibo mis fotos editadas?",
+     "Editamos cada foto con cuidado (piel, color y luz). Al reservar te damos el tiempo estimado de entrega y te avisamos por WhatsApp cuando estén listas."
+    ],
+    [
+     "¿Puedo cambiar la fecha si me surge algo?",
+     "Sí. Avisándonos con anticipación por WhatsApp reprogramamos tu cita sin problema, según disponibilidad de agenda."
+    ]
+   ],
+   "title": "La ternura de tu peque, para siempre · D' Carela Compufoto",
+   "desc": "Crecen en un parpadeo. Congelamos esas sonrisas con primer añito, smash cake y sesiones temáticas llenas de color — con toda la paciencia que tu peque merece.",
+   "ogimg": "https://dcarelacompufoto.com/img/pf_inf_3.webp",
+   "h1": "La ternura de tu peque, para siempre",
+   "lead": "Crecen en un parpadeo. Congelamos esas sonrisas con primer añito, smash cake y sesiones temáticas llenas de color — con toda la paciencia que tu peque merece.",
+   "waHero": "Hola, quiero reservar una sesión de infantiles",
+   "incl_title": "Ternura, color y mucha paciencia",
+   "incl_lead": "Temáticas y globos, Smash cake, Fondos digitales, Cambios de ropa — todo incluido en tu sesión, sin costo extra.",
+   "final_h": "¿Lista para tu sesión de infantiles?",
+   "final_wa": "Hola D' Carela, quiero reservar mi sesión de infantiles 📸",
+   "videos": [],
+   "ldjson": []
+  },
+  "graduacion": {
+   "faq": [
+    [
+     "¿La toga y el birrete están incluidos?",
+     "Sí. Toga, birrete, carpeta y anillo de graduación van incluidos según el combo. Solo llega y posa."
+    ],
+    [
+     "¿Hacen sesiones individuales y de grupo?",
+     "Ambas. Fotografiamos individual, con amistades o toda la promoción. Cuéntanos cuántos son y armamos el plan."
+    ],
+    [
+     "¿Sirve para cualquier nivel (kínder, colegio, universidad)?",
+     "Sí, para todos los niveles. Adaptamos el vestuario y el estilo al logro que estás celebrando."
+    ],
+    [
+     "¿Cómo reservo mi sesión?",
+     "Nos escribes por WhatsApp, elegimos juntos el combo y la fecha, y con un abono dejamos tu cita apartada. Así aseguras tu cupo."
+    ],
+    [
+     "¿Los precios incluyen impresiones y digitales?",
+     "Sí. Cada combo indica exactamente cuántas fotos impresas, digitales, cuadros y detalles incluye. Sin cargos ocultos ni letra chica."
+    ],
+    [
+     "¿Puedo apartar mi fecha con un abono?",
+     "Sí. Con un abono dejamos tu cita reservada y el resto lo completas el día de la sesión. Coordinamos todo por WhatsApp."
+    ],
+    [
+     "¿Dónde están ubicados?",
+     "Tenemos dos sucursales en La Romana: Los Mulos / Villa Hermosa (principal) y Plaza Artesanal. Mira el mapa en la sección “Dónde estamos”."
+    ],
+    [
+     "¿Hacen sesiones fuera del estudio?",
+     "Sí. Vamos a tu locación dentro de La Romana y alrededores. Escríbenos la zona y coordinamos disponibilidad y logística."
+    ],
+    [
+     "¿Cuándo recibo mis fotos editadas?",
+     "Editamos cada foto con cuidado (piel, color y luz). Al reservar te damos el tiempo estimado de entrega y te avisamos por WhatsApp cuando estén listas."
+    ],
+    [
+     "¿Puedo cambiar la fecha si me surge algo?",
+     "Sí. Avisándonos con anticipación por WhatsApp reprogramamos tu cita sin problema, según disponibilidad de agenda."
+    ]
+   ],
+   "title": "Tu logro merece quedar inmortalizado · D' Carela Compufoto",
+   "desc": "Tanto esfuerzo no se celebra con una foto borrosa. Toga, birrete, carpeta y anillo incluidos, dirección profesional y edición premium para una sesión a la altura de tu logro.",
+   "ogimg": "https://dcarelacompufoto.com/img/pf_grad_3.webp",
+   "h1": "Tu logro merece quedar inmortalizado",
+   "lead": "Tanto esfuerzo no se celebra con una foto borrosa. Toga, birrete, carpeta y anillo incluidos, dirección profesional y edición premium para una sesión a la altura de tu logro.",
+   "waHero": "Hola, quiero reservar una sesión de graduaciones",
+   "incl_title": "Tu logro, a la altura",
+   "incl_lead": "Toga, Birrete, Carpeta, Anillo de graduación — todo incluido en tu sesión, sin costo extra.",
+   "final_h": "¿Lista para tu sesión de graduaciones?",
+   "final_wa": "Hola D' Carela, quiero reservar mi sesión de graduaciones 📸",
+   "videos": [
+    "video/vid_grad_1.mp4#t=0.1",
+    "video/vid_grad_2.mp4#t=0.1",
+    "video/vid_grad_3.mp4#t=0.1"
+   ],
+   "ldjson": []
+  },
+  "embarazadas": {
+   "faq": [
+    [
+     "¿Desde qué mes es ideal la sesión de maternidad?",
+     "Normalmente entre el 7.º y 8.º mes la barriguita luce hermosa, pero coordinamos contigo la fecha en que te sientas más cómoda."
+    ],
+    [
+     "¿El vestuario de maternidad está incluido?",
+     "Sí. Vestido, tutú y tiara van incluidos. También puedes traer una prenda especial si lo deseas."
+    ],
+    [
+     "¿Puede acompañarme mi pareja o mis hijos?",
+     "¡Por supuesto! Las fotos en familia son parte de la magia. Dinos quiénes te acompañan y lo preparamos."
+    ],
+    [
+     "¿Cómo reservo mi sesión?",
+     "Nos escribes por WhatsApp, elegimos juntos el combo y la fecha, y con un abono dejamos tu cita apartada. Así aseguras tu cupo."
+    ],
+    [
+     "¿Los precios incluyen impresiones y digitales?",
+     "Sí. Cada combo indica exactamente cuántas fotos impresas, digitales, cuadros y detalles incluye. Sin cargos ocultos ni letra chica."
+    ],
+    [
+     "¿Puedo apartar mi fecha con un abono?",
+     "Sí. Con un abono dejamos tu cita reservada y el resto lo completas el día de la sesión. Coordinamos todo por WhatsApp."
+    ],
+    [
+     "¿Dónde están ubicados?",
+     "Tenemos dos sucursales en La Romana: Los Mulos / Villa Hermosa (principal) y Plaza Artesanal. Mira el mapa en la sección “Dónde estamos”."
+    ],
+    [
+     "¿Hacen sesiones fuera del estudio?",
+     "Sí. Vamos a tu locación dentro de La Romana y alrededores. Escríbenos la zona y coordinamos disponibilidad y logística."
+    ],
+    [
+     "¿Cuándo recibo mis fotos editadas?",
+     "Editamos cada foto con cuidado (piel, color y luz). Al reservar te damos el tiempo estimado de entrega y te avisamos por WhatsApp cuando estén listas."
+    ],
+    [
+     "¿Puedo cambiar la fecha si me surge algo?",
+     "Sí. Avisándonos con anticipación por WhatsApp reprogramamos tu cita sin problema, según disponibilidad de agenda."
+    ]
+   ],
+   "title": "La espera más hermosa, en imágenes · D' Carela Compufoto",
+   "desc": "Este momento no se repite. Sesiones de maternidad con vestido, tutú y tiara incluidos y un trato delicado, para que guardes para siempre la magia de esperarle.",
+   "ogimg": "https://dcarelacompufoto.com/img/pf_emb_6.webp",
+   "h1": "La espera más hermosa, en imágenes",
+   "lead": "Este momento no se repite. Sesiones de maternidad con vestido, tutú y tiara incluidos y un trato delicado, para que guardes para siempre la magia de esperarle.",
+   "waHero": "Hola, quiero reservar una sesión de embarazadas",
+   "incl_title": "La espera, en imágenes",
+   "incl_lead": "Vestido de maternidad, Tutú, Tiara, Trato delicado — todo incluido en tu sesión, sin costo extra.",
+   "final_h": "¿Lista para tu sesión de embarazadas?",
+   "final_wa": "Hola D' Carela, quiero reservar mi sesión de embarazadas 📸",
+   "videos": [
+    "video/vid_emb_1.mp4#t=0.1",
+    "video/vid_emb_2.mp4#t=0.1",
+    "video/vid_emb_3.mp4#t=0.1"
+   ],
+   "ldjson": []
+  },
+  "boda": {
+   "faq": [
+    [
+     "¿Por qué cambia el precio en bodas?",
+     "El precio final cambia según el tamaño del cuadro que elijas y la cantidad de fotos digitales. Todos los importes publicados incluyen el 18% de ITBIS: lo que ves es lo que pagas."
+    ],
+    [
+     "¿Cubren civil, ceremonia y recepción?",
+     "Sí. Tenemos combos por momento: civil, estudio, playa, preboda y recepción. Armamos la cobertura según tu día."
+    ],
+    [
+     "¿Hacen sesión de preboda?",
+     "Sí. La preboda es ideal para soltarte frente a la cámara antes del gran día. Consúltanos por WhatsApp."
+    ],
+    [
+     "¿Cómo reservo mi sesión?",
+     "Nos escribes por WhatsApp, elegimos juntos el combo y la fecha, y con un abono dejamos tu cita apartada. Así aseguras tu cupo."
+    ],
+    [
+     "¿Los precios incluyen impresiones y digitales?",
+     "Sí. Cada combo indica exactamente cuántas fotos impresas, digitales, cuadros y detalles incluye. Sin cargos ocultos ni letra chica."
+    ],
+    [
+     "¿Puedo apartar mi fecha con un abono?",
+     "Sí. Con un abono dejamos tu cita reservada y el resto lo completas el día de la sesión. Coordinamos todo por WhatsApp."
+    ],
+    [
+     "¿Dónde están ubicados?",
+     "Tenemos dos sucursales en La Romana: Los Mulos / Villa Hermosa (principal) y Plaza Artesanal. Mira el mapa en la sección “Dónde estamos”."
+    ],
+    [
+     "¿Hacen sesiones fuera del estudio?",
+     "Sí. Vamos a tu locación dentro de La Romana y alrededores. Escríbenos la zona y coordinamos disponibilidad y logística."
+    ],
+    [
+     "¿Cuándo recibo mis fotos editadas?",
+     "Editamos cada foto con cuidado (piel, color y luz). Al reservar te damos el tiempo estimado de entrega y te avisamos por WhatsApp cuando estén listas."
+    ],
+    [
+     "¿Puedo cambiar la fecha si me surge algo?",
+     "Sí. Avisándonos con anticipación por WhatsApp reprogramamos tu cita sin problema, según disponibilidad de agenda."
+    ]
+   ],
+   "title": "Fotografía de bodas en La Romana | D' Carela Compufoto",
+   "desc": "Fotografía profesional de bodas en La Romana: estudio, civil, playa, preboda, ceremonia y recepción. Combos con precio final e ITBIS incluido.",
+   "ogimg": "https://dcarelacompufoto.com/img/pf_boda_0.webp",
+   "h1": "El sí más importante, capturado con arte",
+   "lead": "Combos de boda pensados para cada momento: civil, estudio, playa, preboda y recepción. Todos los precios publicados incluyen el 18% de ITBIS.",
+   "waHero": "Hola, quiero información de los combos de boda",
+   "incl_title": "Cada momento, con arte",
+   "incl_lead": "Cobertura por momento, Cuadro a elegir, Álbum, Fotos digitales, Llaveros y tazas — todo incluido en tu sesión, sin costo extra.",
+   "final_h": "¿Lista para tu boda?",
+   "final_wa": "Hola D' Carela, quiero reservar mi boda 📸",
+   "videos": [
+    "video/vid_boda_1.mp4#t=0.1",
+    "video/vid_boda_1.mp4#t=0.1",
+    "video/vid_boda_2.mp4#t=0.1",
+    "video/vid_boda_3.mp4#t=0.1"
+   ],
+   "ldjson": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"name\":\"Fotografía de bodas en La Romana\",\"serviceType\":\"Fotografía de bodas\",\"provider\":{\"@type\":\"LocalBusiness\",\"name\":\"D' Carela Compufoto\",\"url\":\"https://dcarelacompufoto.com/\",\"telephone\":\"+1-809-757-5644\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"La Romana\",\"addressCountry\":\"DO\"}},\"areaServed\":{\"@type\":\"City\",\"name\":\"La Romana\"},\"offers\":{\"@type\":\"AggregateOffer\",\"priceCurrency\":\"DOP\",\"lowPrice\":\"6608\",\"offerCount\":\"13\",\"url\":\"https://dcarelacompufoto.com/boda.html\"}}"
+   ]
+  },
+  "inicio": {
+   "faq": [
+    [
+     "¿Cómo reservo mi sesión?",
+     "Nos escribes por WhatsApp, elegimos juntos el combo y la fecha, y con un abono dejamos tu cita apartada. Así aseguras tu cupo."
+    ],
+    [
+     "¿Los precios incluyen impresiones y digitales?",
+     "Sí. Cada combo indica exactamente cuántas fotos impresas, digitales, cuadros y detalles incluye. Sin cargos ocultos ni letra chica."
+    ],
+    [
+     "¿Puedo apartar mi fecha con un abono?",
+     "Sí. Con un abono dejamos tu cita reservada y el resto lo completas el día de la sesión. Coordinamos todo por WhatsApp."
+    ],
+    [
+     "¿Dónde están ubicados?",
+     "Tenemos dos sucursales en La Romana: La Central (Villa Hermosa, la principal) y Plaza Artesanal. Mira el mapa en la sección “Dónde estamos”."
+    ],
+    [
+     "¿Hacen sesiones fuera del estudio?",
+     "Sí. Vamos a tu locación dentro de La Romana y alrededores. Escríbenos la zona y coordinamos disponibilidad y logística."
+    ],
+    [
+     "¿Cuándo recibo mis fotos editadas?",
+     "Editamos cada foto con cuidado (piel, color y luz). Al reservar te damos el tiempo estimado de entrega y te avisamos por WhatsApp cuando estén listas."
+    ],
+    [
+     "¿Puedo cambiar la fecha si me surge algo?",
+     "Sí. Avisándonos con anticipación por WhatsApp reprogramamos tu cita sin problema, según disponibilidad de agenda."
+    ]
+   ],
+   "title": "Captamos tus mejores momentos · D' Carela Compufoto",
+   "desc": "Estudio fotográfico en La Romana: XV años, infantil, graduación, cumpleaños, embarazo y bodas. Reserva tu sesión con D' Carela Compufoto.",
+   "ogimg": "https://dcarelacompufoto.com/img/pf_xv_4.webp",
+   "ldjson": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"PhotographyBusiness\",\"name\":\"D' Carela Compufoto\",\"url\":\"https://dcarelacompufoto.com/\",\"image\":\"https://dcarelacompufoto.com/img/pf_xv_4.webp\",\"telephone\":\"+1-809-757-5644\",\"priceRange\":\"RD$\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"La Romana\",\"addressCountry\":\"DO\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"La Romana\"},\"sameAs\":[\"https://instagram.com/dcarela_compufoto\"],\"location\":[{\"@type\":\"Place\",\"name\":\"La Central · Villa Hermosa\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Villa Hermosa\",\"addressLocality\":\"La Romana\",\"postalCode\":\"22000\",\"addressCountry\":\"DO\"},\"hasMap\":\"https://maps.app.goo.gl/HwabKLVeUr7czfp16\"},{\"@type\":\"Place\",\"name\":\"Plaza Artesanal\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Calle Dr. Teófilo Ferry esq.\",\"addressLocality\":\"La Romana\",\"postalCode\":\"22000\",\"addressCountry\":\"DO\"},\"hasMap\":\"https://maps.app.goo.gl/u1TQ9NmXCeVwQxUp7\"}]}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cómo reservo mi sesión?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Nos escribes por WhatsApp, elegimos juntos el combo y la fecha, y con un abono dejamos tu cita apartada. Así aseguras tu cupo.\"}},{\"@type\":\"Question\",\"name\":\"¿Los precios incluyen impresiones y digitales?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Cada combo indica exactamente cuántas fotos impresas, digitales, cuadros y detalles incluye. Sin cargos ocultos ni letra chica.\"}},{\"@type\":\"Question\",\"name\":\"¿Puedo apartar mi fecha con un abono?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Con un abono dejamos tu cita reservada y el resto lo completas el día de la sesión. Coordinamos todo por WhatsApp.\"}},{\"@type\":\"Question\",\"name\":\"¿Dónde están ubicados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tenemos dos sucursales en La Romana: La Central (Villa Hermosa, la principal) y Plaza Artesanal. Mira el mapa en la sección “Dónde estamos”.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacen sesiones fuera del estudio?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Vamos a tu locación dentro de La Romana y alrededores. Escríbenos la zona y coordinamos disponibilidad y logística.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuándo recibo mis fotos editadas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Editamos cada foto con cuidado (piel, color y luz). Al reservar te damos el tiempo estimado de entrega y te avisamos por WhatsApp cuando estén listas.\"}},{\"@type\":\"Question\",\"name\":\"¿Puedo cambiar la fecha si me surge algo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Avisándonos con anticipación por WhatsApp reprogramamos tu cita sin problema, según disponibilidad de agenda.\"}}]}"
+   ]
+  }
+ }
+}
