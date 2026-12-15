@@ -19,7 +19,7 @@ if (import.meta.url === `file://${process.argv[1].replace(/\\/g, '/')}` || proce
   const soloVerificar = process.argv.includes('--check');
   let difieren = 0;
   for (const [archivo, html] of Object.entries(paginas)) {
-    const actual = fs.existsSync(path.join(RAIZ, archivo)) ? fs.readFileSync(path.join(RAIZ, archivo), 'utf8') : null;
+    const actual = fs.existsSync(path.join(RAIZ, archivo)) ? fs.readFileSync(path.join(RAIZ, archivo), 'utf8').replace(/\r\n/g, '\n') : null;
     if (actual !== html) difieren += 1;
     if (!soloVerificar) escribir(archivo, html);
   }

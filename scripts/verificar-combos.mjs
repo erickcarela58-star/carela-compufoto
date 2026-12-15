@@ -97,7 +97,7 @@ if (ahora.navidad.length !== 22) falla(`Navidad: ${ahora.navidad.length} paquete
 // 5) Las páginas generadas son reproducibles (nadie editó los HTML a mano)
 const generadas = generarPaginas();
 for (const [archivo, html] of Object.entries(generadas)) {
-  if (!fs.existsSync(path.join(RAIZ, archivo)) || fs.readFileSync(path.join(RAIZ, archivo), 'utf8') !== html) falla(`${archivo} no coincide con build-web.mjs (ejecuta node scripts/build-web.mjs)`);
+  if (!fs.existsSync(path.join(RAIZ, archivo)) || fs.readFileSync(path.join(RAIZ, archivo), 'utf8').replace(/\r\n/g, '\n') !== html) falla(`${archivo} no coincide con build-web.mjs (ejecuta node scripts/build-web.mjs)`);
 }
 
 // 6) Opcional: Caja
