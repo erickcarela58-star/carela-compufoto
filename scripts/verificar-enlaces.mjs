@@ -10,6 +10,7 @@ const PAGINAS = ['index.html', 'inicio.html', 'contacto.html', 'album.html', 'xv
 const SIN_PIXEL = new Set(['album.html', '404.html']);
 const NUMEROS = { '18495245620': 'La Central y ventas web', '18097575644': 'línea del negocio', '18098337809': 'Plaza Artesanal' };
 const PROHIBIDAS = [/cientos de familias/i, /cupos limitados/i, /cupos por semana/i, /\+\s*15 años/i, /entrega r[aá]pida/i];
+const ORIGEN = '65c1729';
 const errores = [];
 const falla = (pag, m) => errores.push(`${pag}: ${m}`);
 let internos = 0, wa = 0;
@@ -78,8 +79,49 @@ for (const pagina of PAGINAS) {
   if (!pagina.startsWith('navidad') && /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(visible.replace(/<a[^>]*wa\.me[^>]*>/g, ''))) falla(pagina, 'emoji en el contenido visible');
 }
 
+// Enlaces ENTRANTES: páginas que no se rehicieron (portafolio, apps, combos, 404, fondos...) y apuntan a las rehechas.
+const REHECHAS = new Set(PAGINAS.filter((p) => p !== '404.html'));
+let entrantes = 0;
+for (const origen of fs.readdirSync(RAIZ).filter((f) => f.endsWith('.html') && !PAGINAS.includes(f))) {
+  const html = leer(origen);
+  const lista = [...html.matchAll(/(?:href|src)=["']([^"']+)["']/g)].map((m) => m[1]);
+  for (const v of lista) {
+    if (v.startsWith('#') || /^(mailto:|tel:|data:|javascript:)/.test(v)) continue;
+    const abs = v.replace(/^https:\/\/dcarelacompufoto\.com\/?/, '');
+    if (/^https?:|^\/\//.test(abs) || abs.includes('${')) continue;
+    const destino = path.posix.normalize(path.posix.join('.', abs.split('#')[0].split('?')[0] || 'index.html')) || 'index.html';
+    const ancla = abs.split('#')[1];
+    if (!REHECHAS.has(destino === '.' ? 'index.html' : destino)) continue;
+    entrantes += 1;
+    if (ancla && !idsDe(leer(destino === '.' ? 'index.html' : destino)).has(ancla)) falla(origen, `enlaza a ${destino}#${ancla} y esa ancla ya no existe`);
+  }
+}
+
+// Anclas que existían en origin/main y podrían estar en anuncios o mensajes ya enviados.
+const SOLO_JS = new Set(['nav', 'draggrid', 'dragwrap', 'gal3d', 'exg']); // andamiaje del carrusel/arrastre y cuadrícula generada por JS
+let anclas = 0;
+for (const p of PAGINAS.filter((x) => !['404.html', 'navidad/index.html'].includes(x))) {
+  let viejo; try { viejo = execFileSync('git', ['show', `${ORIGEN}:${p}`], { cwd: RAIZ, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch { continue; }
+  const ahora = idsDe(leer(p));
+  for (const id of idsDe(viejo)) { if (SOLO_JS.has(id)) continue; anclas += 1; if (!ahora.has(id)) falla(p, `se perdió la ancla #${id} que existía en origin/main`); }
+}
+
+// Acoplamiento con el CRM: vestidosXvWeb lee xv.html -> <script src=...site.js> -> DRESSES para el PDF de XV.
+{
+  const xv = leer('xv.html');
+  const m = xv.match(/<script\b[^>]*\bsrc=["']([^"']*site\.js(?:\?[^"']*)?)["'][^>]*>/i);
+  if (!m) falla('xv.html', 'ya no enlaza site.js: el CRM (vestidosXvWeb) no podrá leer los vestidos');
+  else {
+    const js = leer('assets/site.js');
+    const bloque = js.match(/\b(?:const|let|var)\s+DRESSES\s*=\s*\[([\s\S]*?)\]\s*;/);
+    const enJs = bloque ? [...bloque[1].matchAll(/\['[^']+','([a-z0-9_-]+)'/gi)].map((x) => x[1]).sort() : [];
+    const enHtml = [...new Set([...xv.matchAll(/img\/(vestido_[a-z_]+)\.webp/g)].map((x) => x[1]))].sort();
+    if (!enJs.length || enJs.join() !== enHtml.join()) falla('xv.html', `vestidos de la página (${enHtml.length}) distintos a DRESSES de site.js (${enJs.length})`);
+    if (/<script(?![^>]*type="text\/plain")[^>]*site\.js/.test(xv)) falla('xv.html', 'site.js no debe ejecutarse en la página nueva');
+  }
+}
+
 // Archivos de SEO y dominio que no deben cambiar respecto al origen
-const ORIGEN = '65c1729';
 for (const f of ['robots.txt', 'CNAME', '_headers', '_redirects']) {
   try { execFileSync('git', ['diff', '--quiet', ORIGEN, '--', f], { cwd: RAIZ }); } catch { falla(f, 'cambió respecto a origin/main'); }
 }
@@ -88,6 +130,6 @@ const antes = execFileSync('git', ['show', `${ORIGEN}:sitemap.xml`], { cwd: RAIZ
 for (const u of antes.match(/<loc>[^<]+<\/loc>/g)) if (!mapa.includes(u)) falla('sitemap.xml', `se perdió ${u}`);
 for (const p of PAGINAS.filter((x) => !['404.html', 'inicio.html', 'navidad/index.html', 'index.html'].includes(x))) if (!mapa.includes(`/${p}</loc>`)) falla('sitemap.xml', `falta ${p}`);
 
-console.log(`Páginas revisadas: ${PAGINAS.length} · referencias internas: ${internos} · enlaces de WhatsApp: ${wa}`);
+console.log(`Páginas revisadas: ${PAGINAS.length} · referencias internas: ${internos} · enlaces de WhatsApp: ${wa} · enlaces entrantes: ${entrantes} · anclas de origin conservadas: ${anclas}`);
 if (errores.length) { console.error('\nFALLOS:\n- ' + errores.join('\n- ')); process.exit(1); }
 console.log('OK: sin enlaces rotos, números de WhatsApp correctos.');

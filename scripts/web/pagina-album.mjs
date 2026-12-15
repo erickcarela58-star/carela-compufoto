@@ -39,7 +39,7 @@ export function paginaAlbum() {
   <ol class="pasos">
 ${PASOS.map(([t, d]) => `    <li><h3>${t}</h3><p>${d}</p></li>`).join('\n')}
   </ol></div></section>
-<section class="seccion seccion-tinte" id="ejemplo"><div class="envoltorio">
+<section class="seccion seccion-tinte" id="ejemplo"><div class="envoltorio"><span id="album-grid"></span>
   <h2 class="titulo">Así se ve tu galería privada</h2>
   <p class="bajada">Este es un ejemplo con fotos reales de nuestro estudio. Tu álbum tendrá tus fotos.</p>
   <ul class="galeria">${fotos.map((s) => `<li>${foto(s, 'Foto de ejemplo de un álbum digital', { sizes: '(max-width:700px) 46vw, (max-width:1100px) 31vw, 280px' })}</li>`).join('')}</ul>

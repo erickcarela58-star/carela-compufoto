@@ -152,3 +152,9 @@ h1,h2,h3,h4,.serif,.section-title,.package h3,.step-body h3,.live-summary h3,.li
 @media(max-width:380px){.scene-card .caption strong,.scene-card .caption small{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .wizard-head>div{flex:1 1 auto}
+.request-actions .btn,.wizard-nav .btn,.mobile-bar .btn{font-size:15px;padding-inline:14px}
+.inline-preview{background:#fff;border:1px solid var(--line)}
+.inline-preview strong{font-size:14px;color:var(--nv-texto)}.inline-preview small{font-size:14px;color:var(--muted)}
+.size-row .amount output,.amount output{font-size:16px}
+.scene-card .caption small,.scene-card .caption strong{font-size:14px}
+#app{--gold:#0a5fa6!important;--accent:#083878!important;--accentSoft:transparent!important}

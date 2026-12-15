@@ -38,7 +38,7 @@ export function paginaInicio(combos, { alterna = false } = {}) {
   </div>
   <figure class="portada-foto">${foto(FOTO_INICIO, ALT_INICIO, { eager: true, sizes: '(max-width:900px) 92vw, 520px' })}</figure>
 </div></section>
-<section class="seccion seccion-tinte" id="sesiones"><div class="envoltorio">
+<section class="seccion seccion-tinte" id="sesiones"><div class="envoltorio"><span id="categorias"></span><span id="portafolio"></span>
   <h2 class="titulo">Una sesión para cada ocasión</h2>
   <p class="bajada">Cada categoría tiene su página con todos los combos, qué incluye cada uno y su precio.</p>
   <ul class="tarjetas-sesion">${tarjetas}</ul>
