@@ -24,9 +24,12 @@ a{display:inline-block;background:linear-gradient(135deg,#fff,#c79cff);color:#25
 </div>
 <script>
 (function(){
-  var base = '/carela-compufoto';
+  // Dominio propio (CNAME): el sitio está en la raíz. En github.io cuelga de /carela-compufoto.
+  var repo = '/carela-compufoto';
   var path = location.pathname;
-  var p = (path.indexOf(base) === 0 ? path.slice(base.length) : path).replace(/\/+$/, '') || '/';
+  var base = (path === repo || path.indexOf(repo + '/') === 0) ? repo : '';
+  var p = path.slice(base.length).replace(/\/+$/, '') || '/';
+  document.getElementById('fallback').href = base + '/';
 
   var exact = {
     '/combos': 'combos.html',
