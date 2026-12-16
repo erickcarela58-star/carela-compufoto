@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Combos fotográficos en La Romana · D' Carela Compufoto</title>
-<meta name="description" content="Compara 39 combos fotográficos vigentes para XV, infantil, graduación, cumpleaños y maternidad. Reserva en Los Mulos o Plaza Artesanal.">
+<meta name="description" content="Compara 38 combos fotográficos vigentes para XV, infantil, graduación, cumpleaños y maternidad. Reserva en Los Mulos o Plaza Artesanal.">
 <meta name="theme-color" content="#f5f7fb">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://dcarelacompufoto.com/combos.html">
@@ -1082,7 +1082,7 @@ Lun-Vie 8AM-7PM · Sáb 8AM-6PM · Dom 8AM-5PM</div>
       backBtn.hidden=stepIndex===0;
       nextBtn.textContent=step.kind==='summary'?'Enviar por WhatsApp':'Continuar';
       var html='<div class="wiz-card"><b>'+escapeHtml(co.comboName)+' · '+escapeHtml(co.price)+'</b><span>'+escapeHtml(co.categoryLabel)+(co.included?' · '+escapeHtml(co.included):'')+'</span></div>';
-      html+='<div class="wiz-q">'+escapeHtml(step.question)+'</div>';
+      html+='<div class="wiz-q" id="wizQ">'+escapeHtml(step.question)+'</div>';
       if(step.help)html+='<div class="wiz-help">'+escapeHtml(step.help)+'</div>';
       if(step.fondosLink)html+='<a class="wiz-fondos-link" href="fondos.html" target="_blank" rel="noopener" style="display:block;margin:4px 0 8px;padding:11px 14px;border-radius:12px;background:transparent;border:1.5px solid var(--accent,#df5a62);color:var(--accent,#df5a62);font-weight:700;text-decoration:none;text-align:center;font-size:14px;line-height:1.3">🎨 Ver galería de fondos para tu sesión →</a>';
       if(ctx.error)html+='<div class="wiz-error">'+escapeHtml(ctx.error)+'</div>';
@@ -1096,9 +1096,9 @@ Lun-Vie 8AM-7PM · Sáb 8AM-6PM · Dom 8AM-5PM</div>
         html+='</div>';
       }else if(step.kind==='field'){
         var attrs=step.key==='tentativeDate'?' min="'+todayIso()+'"':'';
-        html+='<input class="wiz-input" type="'+escapeHtml(step.type)+'" value="'+escapeHtml(currentValue(step.key)||'')+'" placeholder="'+escapeHtml(step.placeholder)+'"'+attrs+'>';
+        html+='<input class="wiz-input" aria-labelledby="wizQ" type="'+escapeHtml(step.type)+'" value="'+escapeHtml(currentValue(step.key)||'')+'" placeholder="'+escapeHtml(step.placeholder)+'"'+attrs+'>';
       }else if(step.kind==='text'){
-        html+='<textarea class="wiz-textarea" placeholder="'+escapeHtml(step.placeholder)+'">'+escapeHtml(currentValue(step.key)||'')+'</textarea>';
+        html+='<textarea class="wiz-textarea" aria-labelledby="wizQ" placeholder="'+escapeHtml(step.placeholder)+'">'+escapeHtml(currentValue(step.key)||'')+'</textarea>';
       }else if(step.kind==='summary'){
         html+='<div class="wiz-summary">'+escapeHtml(makeSummary())+'</div>';
         html+='<div class="wiz-fallback">Enlace original disponible si necesitas saltar el wizard: <a href="'+escapeHtml(co.fallbackHref)+'" target="_blank" rel="noopener">abrir WhatsApp original</a></div>';

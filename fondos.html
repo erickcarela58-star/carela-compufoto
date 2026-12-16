@@ -170,6 +170,7 @@
   document.getElementById("grid").addEventListener("click", function(e){
     var ph = e.target.closest(".ph"); if(!ph) return;
     lbimg.src = ph.getAttribute("data-full");
+    lbimg.alt = "Fondo " + ph.getAttribute("data-code");
     lbwa.href = waLink(ph.getAttribute("data-code"));
     lb.classList.add("open");
   });

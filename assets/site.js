@@ -56,7 +56,7 @@ function ensureLB(){
   LB.innerHTML='<button class="lb-btn lb-close" aria-label="Cerrar">✕</button><button class="lb-btn lb-prev" aria-label="Anterior">‹</button><img alt=""><button class="lb-btn lb-next" aria-label="Siguiente">›</button><div class="lb-count"></div>';
   document.body.appendChild(LB);
   const img=$('img',LB),count=$('.lb-count',LB);
-  function show(){img.src=lbList[lbIdx];count.textContent=(lbIdx+1)+' / '+lbList.length;}
+  function show(){img.src=lbList[lbIdx];img.alt='Foto '+(lbIdx+1)+' de '+lbList.length;count.textContent=(lbIdx+1)+' / '+lbList.length;}
   $('.lb-close',LB).onclick=()=>LB.classList.remove('open');
   $('.lb-prev',LB).onclick=e=>{e.stopPropagation();lbIdx=(lbIdx-1+lbList.length)%lbList.length;show();};
   $('.lb-next',LB).onclick=e=>{e.stopPropagation();lbIdx=(lbIdx+1)%lbList.length;show();};
@@ -577,7 +577,7 @@ function initWizard(){
   const SUC={'Sucursal La Central / Villa Hermosa':'18495245620','Sucursal Plaza Artesanal':'18098337809','Fuera del estudio':'18495245620'};
   const DRESS_NAMES=DRESSES.map(d=>d[0]).concat(['Confirmar por WhatsApp']);
   const back=document.createElement('div');back.className='wiz-back';
-  back.innerHTML='<div class="wiz" role="dialog" aria-modal="true"><div class="wiz-head"><div class="row"><div>'+
+  back.innerHTML='<div class="wiz" role="dialog" aria-modal="true" aria-labelledby="wzTitle"><div class="wiz-head"><div class="row"><div>'+
     '<div class="wiz-combo" id="wzCombo"></div><h3 id="wzTitle">Reserva tu sesión</h3><p id="wzSub"></p></div>'+
     '<button class="wiz-x" aria-label="Cerrar">✕</button></div><div class="wiz-prog"><i id="wzProg"></i></div></div>'+
     '<div class="wiz-body" id="wzBody"></div>'+
@@ -613,11 +613,11 @@ function initWizard(){
     progEl.style.width=Math.round(idx/(steps.length-1)*100)+'%';
     titleEl.textContent=ctx.cat==='boda'?'Reserva de boda':'Reserva tu sesión';
     subEl.textContent='Paso '+(idx+1)+' de '+steps.length;
-    let h='<div class="wiz-q">'+st.q+'</div>'+(st.help?'<div class="wiz-help">'+st.help+'</div>':'');
+    let h='<div class="wiz-q" id="wzQ">'+st.q+'</div>'+(st.help?'<div class="wiz-help">'+st.help+'</div>':'');
     if(st.type==='options')h+='<div class="wiz-opts">'+st.opts.map(o=>'<button class="wiz-opt'+(val(st.key)===o?' on':'')+'" data-o="'+escA(o)+'"><span class="dot"></span>'+o+'</button>').join('')+'</div>';
-    else if(st.type==='date')h+='<input class="wiz-input" type="date" id="wzF" min="'+todayIso()+'" value="'+escA(val(st.key)||'')+'">';
-    else if(st.type==='time')h+='<input class="wiz-input" type="time" id="wzF" value="'+escA(val(st.key)||'')+'">';
-    else if(st.type==='text')h+='<input class="wiz-input" type="text" id="wzF" placeholder="'+escA(st.ph||'')+'" value="'+escA(val(st.key)||'')+'">';
+    else if(st.type==='date')h+='<input class="wiz-input" type="date" id="wzF" aria-labelledby="wzQ" min="'+todayIso()+'" value="'+escA(val(st.key)||'')+'">';
+    else if(st.type==='time')h+='<input class="wiz-input" type="time" id="wzF" aria-labelledby="wzQ" value="'+escA(val(st.key)||'')+'">';
+    else if(st.type==='text')h+='<input class="wiz-input" type="text" id="wzF" aria-labelledby="wzQ" placeholder="'+escA(st.ph||'')+'" value="'+escA(val(st.key)||'')+'">';
     else if(st.type==='summary')h+='<div class="wiz-sum">'+summaryRows().map(r=>'<div class="r"><b>'+r[0]+'</b><span>'+escA(r[1])+'</span></div>').join('')+'</div>';
     h+='<div class="wiz-err" id="wzErr"></div>';
     bodyEl.innerHTML=h;backBtn.disabled=idx===0;nextBtn.textContent=st.type==='summary'?'Enviar por WhatsApp ✓':'Continuar';
