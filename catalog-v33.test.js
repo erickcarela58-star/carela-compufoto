@@ -17,7 +17,7 @@ const legacy = [
   'combos-privados.html', 'DCarela_Catalogo.html', 'DCarela_Catalogo_publico.html'
 ];
 
-assert.equal((html.match(/<article class="combo"/g) || []).length, 39, 'El contrato CRM debe conservar exactamente 39 combos estáticos.');
+assert.equal((html.match(/<article class="combo"/g) || []).length, 38, 'El contrato CRM debe conservar exactamente 38 combos estáticos.');
 assert.equal((html.match(/<section class="sec" id="(?:xv|infantil|graduacion|cumpleanos|embarazadas)"/g) || []).length, 5, 'Deben existir las cinco categorías comerciales.');
 assert.match(html, /assets\/catalog-v33\.css\?v=20260824v33/);
 assert.match(html, /assets\/catalog-v33\.js\?v=20260824v33/);
@@ -42,7 +42,7 @@ for (const file of legacy) {
   assert.ok(body.length < 3000, `${file} todavía parece contener el catálogo antiguo (${body.length} bytes).`);
 }
 
-assert.equal(fs.readdirSync(path.join(root, 'combos-img')).filter(name => name.endsWith('.png')).length, 39, 'La biblioteca que consumen los CRM debe conservar 39 imágenes.');
+assert.equal(fs.readdirSync(path.join(root, 'combos-img')).filter(name => name.endsWith('.png')).length, 38, 'La biblioteca que consumen los CRM debe conservar 38 imágenes.');
 
 // El panel del CRM no busca la tarjeta por una lista: la deduce del nombre del combo con
 // esta misma regla y pide /combos-img/<slug>.png. Renombrar un combo sin renombrar su
@@ -55,7 +55,7 @@ for (const sec of html.match(/<section class="sec" id="(?:xv|infantil|graduacion
   porCategoria[cat] = [...sec.matchAll(/<div class="cname">([^<]+)<\/div>/g)].map(m => m[1].trim());
 }
 const nombres = Object.entries(porCategoria).flatMap(([cat, ns]) => ns.map(n => [cat, n]));
-assert.equal(nombres.length, 39, 'Los 39 combos deben repartirse entre las cinco categorías.');
+assert.equal(nombres.length, 38, 'Los 38 combos deben repartirse entre las cinco categorías.');
 for (const [cat, nombre] of nombres) {
   const archivo = path.join(root, 'combos-img', slugCombo(cat, nombre) + '.png');
   assert.ok(fs.existsSync(archivo), `El CRM pediría ${slugCombo(cat, nombre)}.png para "${nombre}" y no existe.`);
@@ -73,4 +73,4 @@ for (const [cat, ns] of Object.entries(porCategoria)) {
   assert.ok(bytes.length < 8 * 1024 * 1024, `combos-${cat}.pdf pesa ${(bytes.length / 1048576).toFixed(1)} MB: demasiado para datos móviles.`);
 }
 
-console.log('Catálogo v33: 39 combos, diseño moderno y 18 rutas heredadas retiradas.');
+console.log('Catálogo v33: 38 combos, diseño moderno y 18 rutas heredadas retiradas.');

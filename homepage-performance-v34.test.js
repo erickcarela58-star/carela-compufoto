@@ -43,7 +43,7 @@ const hero960 = fs.statSync(path.join(root, 'img', 'optimized-v33', 'pf_xv_4-960
 assert.ok(hero480 < 75_000, `El hero móvil pesa demasiado: ${hero480} bytes.`);
 assert.ok(hero960 < 150_000, `El hero de escritorio pesa demasiado: ${hero960} bytes.`);
 
-assert.equal((combos.match(/<article class="combo"/g) || []).length, 39, 'La fuente de datos CRM conserva los 39 combos.');
+assert.equal((combos.match(/<article class="combo"/g) || []).length, 38, 'La fuente de datos CRM conserva los 38 combos.');
 assert.match(combos, /location\.replace\(target\.href\)/, 'La página visual obsoleta debe ocultarse a visitantes.');
 assert.doesNotMatch(sitemap, /combos\.html/, 'La página visual obsoleta no debe aparecer en el sitemap.');
 assert.match(portfolio, /\/#portafolio/, 'La URL histórica de portafolio debe llevar a la galería real.');

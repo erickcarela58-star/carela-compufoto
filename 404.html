@@ -54,7 +54,11 @@ a{display:inline-block;background:linear-gradient(135deg,#fff,#c79cff);color:#25
   }
 
   if (target !== null) {
-    location.replace(base + '/' + target);
+    var parts = target.split('#');
+    var url = parts[0];
+    var q = location.search.slice(1);
+    if (q) url += (url.indexOf('?') === -1 ? '?' : '&') + q;
+    location.replace(base + '/' + url + (parts[1] ? '#' + parts[1] : location.hash));
   } else {
     document.getElementById('msg').textContent = 'No encontramos esa página.';
     document.getElementById('fallback').style.display = 'inline-block';
